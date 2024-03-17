@@ -3,13 +3,13 @@ The Laravel UTM-Parameters package provides a convenient way to handle UTM param
 ## How UTM Parameters are Processed
 When a user clicks on a URL containing UTM parameters like **utm_source**, **utm_medium**, and **utm_campaign**, the Laravel application processes the request. The package's middleware automatically parses these parameters from the URL.
 
-### Step 1: Parsing and Extracting
-Parsed UTM parameters are securely extracted from the URL, ready for further processing within the application.
+### Parsing and Extracting Parsed
+UTM parameters are securely extracted from the URL, ready for further processing within the application.
 
-### Step 2: Storing for Session Persistence
+### Storing for Session Persistence 
 The extracted UTM parameters are securely stored in the user's session, ensuring persistence throughout their browsing session.
 
-### Step 3: Retrieving and Utilizing
+### Retrieving and Utilizing
 Developers can easily access and utilize the stored UTM parameters using the provided helper functions. These functions enable developers to retrieve individual UTM parameters or check for specific parameter values as needed.
 
 ## Customization and Flexibility
