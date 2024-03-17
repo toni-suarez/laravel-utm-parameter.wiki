@@ -1,5 +1,3 @@
-# Installation Guide (Laravel 8.x to 10.x)
-
 ## Introduction
 The Laravel UTM-Parameters package provides a lightweight way to handle UTM parameters session-based in your Laravel application. This guide will walk you through the installation process step by step.
 
