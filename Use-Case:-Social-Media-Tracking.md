@@ -6,10 +6,11 @@ Imagine you're promoting your website or products/services on various social med
 ## Implementation
 To implement social media tracking with UTM parameters, you'll need to create unique UTM parameters for each social media platform and append them to the URLs shared on those platforms. Below is an example of how you can structure the UTM parameters for social media tracking:
 
-Facebook: utm_source=facebook&utm_medium=social&utm_campaign=social_media
-Twitter: utm_source=twitter&utm_medium=social&utm_campaign=social_media
-Instagram: utm_source=instagram&utm_medium=social&utm_campaign=social_media
-LinkedIn: utm_source=linkedin&utm_medium=social&utm_campaign=social_media
+* Facebook: utm_source=facebook&utm_medium=social&utm_campaign=social_media
+* Twitter: utm_source=twitter&utm_medium=social&utm_campaign=social_media
+* Instagram: utm_source=instagram&utm_medium=social&utm_campaign=social_media
+* LinkedIn: utm_source=linkedin&utm_medium=social&utm_campaign=social_media
+
 You can then analyze the traffic and engagement from each social media platform by tracking the UTM parameters in your analytics tool or database. Here's an example of how you can visualize the data:
 
 ```blade
