@@ -8,6 +8,7 @@ To implement A/B testing with UTM parameters, you'll need to create multiple var
 
 Version A: https://www.example.com/home?utm_source=abtest&utm_campaign=homepage&utm_content=variation_a
 Version B: https://www.example.com/home?utm_source=abtest&utm_campaign=homepage&utm_content=variation_b
+
 You can then analyze the performance of each version by tracking metrics such as click-through rates, conversion rates, and engagement using UTM parameters. Here's an example of how you can compare the results:
 
 ```blade
