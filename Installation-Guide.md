@@ -55,7 +55,7 @@ use Suarez\UtmParameter\Middleware\UtmParameters;
 To apply UTM-Parameters to specific routes, use the following middleware: `utm-parameters`
 
 ```php
-Route::middleware('utm-parameters')->get('langing-page/{slug}', 'LandingPageController@show');
+Route::middleware('utm-parameters')->get('landing-page/{slug}', 'LandingPageController@show');
 ```
 
 ### Step 4: Usage
