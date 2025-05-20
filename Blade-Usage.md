@@ -24,15 +24,6 @@ To retrieve the value of a single UTM parameter, use `get_utm($key)`. Pass the d
 ```blade
 {{-- Display a welcome message based on the UTM source --}}
 @if (get_utm('utm_source'))
-    <p>Welcome! We see you came from {{ get_utm('utm_source') }}.</p>
-@endif
-```
-
-*Self-correction: The original example used `get_utm('source')`. While `source` is a common alias, the actual UTM parameter is `utm_source`. I'll stick to the more explicit `utm_source` for clarity, but acknowledge that the package might handle aliases. For the purpose of this documentation, being explicit is better.*
-
-```blade
-{{-- Display a welcome message based on the UTM source --}}
-@if (get_utm('utm_source'))
     <p>You arrived via our {{ get_utm('utm_source') }} channel!</p>
 @else
     <p>Welcome to our site!</p>
