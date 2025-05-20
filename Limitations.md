@@ -1,13 +1,39 @@
-While the Laravel UTM-Parameters package offers useful functionality for handling UTM parameters in your Laravel application, it also comes with certain limitations. Here are some of the key limitations to consider:
+## Understanding its Scope
 
-### No Tracking Functionality
-The package does not include tracking mechanisms to record user interactions or campaign performance. It solely focuses on parsing and managing UTM parameters passed in URLs. This means that while you can capture and utilize UTM parameters within your application, you'll need to rely on external analytics tools or custom tracking solutions to monitor and analyze user behavior and campaign effectiveness.
+The Laravel UTM-Parameters package provides a streamlined way to capture and manage UTM parameters within your Laravel application. To integrate it effectively, it's helpful to understand its specific focus and what functionalities you might need to address with other tools or custom solutions.
 
-### Session Reliance
-The package relies on session storage to persist UTM parameter data throughout a user's session. While this approach simplifies UTM parameter management within the Laravel application, it may not be suitable for applications with long or complex user journeys where session data management becomes challenging. Additionally, session-based storage may not be ideal for scenarios where you need to track user interactions beyond a single session.
+### Focused on Parsing, Not Comprehensive Tracking
 
-### Client-Side Handling
-UTM parameters are typically appended to URLs and processed on the server-side. While the package provides server-side middleware for processing UTM parameters, it does not offer client-side JavaScript solutions for handling UTM parameters. This means that any client-side interactions or modifications to UTM parameters would need to be implemented separately using custom JavaScript code or third-party libraries.
+This package excels at parsing UTM parameters from URLs and making them accessible in your application. However, it's designed as a specialized tool and doesn't include built-in features for:
 
-### Middleware Overhead
-Adding middleware to process UTM parameters may introduce additional overhead to each HTTP request handled by your Laravel application. While the impact may be negligible for most applications, in high-traffic environments or applications with complex middleware pipelines, the cumulative overhead of processing UTM parameters for each request could potentially impact performance and scalability. It's important to consider the trade-offs and performance implications when adding middleware for UTM parameter processing.
+* **User interaction tracking:** Recording how users engage with your site after arriving via a tagged URL.
+
+* **Campaign performance analytics:** Aggregating data to measure the effectiveness of your campaigns.
+
+For these broader analytics capabilities, you'll want to integrate dedicated analytics platforms (like Google Analytics) or implement your own tracking mechanisms. This allows the package to remain lightweight and focused on its core task.
+
+### Relies on Session Storage for Persistence
+
+The package typically uses PHP sessions to store UTM parameter data throughout a user's visit. This approach is straightforward and works well for many common use cases.
+
+Consider these points regarding session reliance:
+
+* **User Journey Length:** For applications with exceptionally long or complex user journeys, managing data persistence solely through sessions might require careful planning.
+
+* **Cross-Session Tracking:** If you need to track user data or attribute conversions beyond a single session, you may need to explore alternative storage or identification strategies.
+
+### Primarily a Server-Side Solution
+
+Laravel UTM-Parameters operates on the server-side, inspecting incoming HTTP requests to extract UTM data via its middleware.
+
+* **No Client-Side Component:** It doesn't offer out-of-the-box JavaScript utilities for capturing or manipulating UTM parameters directly in the user's browser. If your application requires dynamic client-side interaction with UTM parameters (e.g., capturing them before a page reload or modifying them via JavaScript), you'll need to implement this logic separately.
+
+### Middleware Performance Considerations
+
+Like any middleware, the code that processes UTM parameters adds a small amount to the request handling time.
+
+* **Typical Impact:** For most applications, this overhead is minimal and unlikely to be noticeable.
+
+* **High-Traffic Scenarios:** In environments with extremely high traffic or applications with an already extensive middleware pipeline, it's always a good practice to monitor performance. This ensures that the convenience of automated UTM handling continues to align with your application's performance requirements.
+
+By understanding these aspects, you can better decide how the Laravel UTM-Parameters package fits into your overall analytics and tracking strategy.
